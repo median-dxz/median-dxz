@@ -1,5 +1,3 @@
-### MedianDxz | 君の指先で舞っている電光は、私の今生に変わらない信仰
-
 <div align="center">
 
 <picture>
