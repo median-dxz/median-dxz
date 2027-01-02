@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="248" viewBox="0 0 760 248" role="img" aria-label="median-dxz terminal GitHub stats">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "PingFang SC", "Microsoft YaHei", monospace; font-size: 13px; }
+    .chrome-text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; }
+    .line { opacity: 0; animation: fadeIn 0.25s ease forwards; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .line { opacity: 1; animation: none; }
+      .cursor { animation: none; }
+    }
+  </style>
+
+  <rect x="0.75" y="0.75" width="758.5" height="246.5" rx="12" fill="#1a1b26" stroke="#292e42" stroke-width="1.5"/>
+  <path d="M 1 12 A 11 11 0 0 1 12 1 L 748 1 A 11 11 0 0 1 759 12 L 759 36 L 1 36 Z" fill="#16161e"/>
+  <line x1="1" y1="36" x2="759" y2="36" stroke="#292e42" stroke-width="1"/>
+
+  <circle cx="22" cy="18.5" r="5" fill="#ff5f56"/>
+  <circle cx="38" cy="18.5" r="5" fill="#ffbd2e"/>
+  <circle cx="54" cy="18.5" r="5" fill="#27c93f"/>
+  <text x="380" y="22.5" text-anchor="middle" class="chrome-text" fill="#565f89">median-dxz@github: ~</text>
+  <text x="742" y="22.5" text-anchor="end" class="chrome-text" fill="#565f89">zsh</text>
+
+  <text x="22" y="72" class="mono line" fill="#a9b1d6" style="animation-delay: 0s"><tspan fill="#9ece6a">➜</tspan> <tspan fill="#7aa2f7">~</tspan> gh stats --user median-dxz</text>
+  <text x="22" y="98" class="mono line" fill="#a9b1d6" style="animation-delay: 0.14s"><tspan fill="#bb9af7">bio</tspan>      : 君の指先で舞っている電光は、私の今生に変わらない信仰</text>
+  <text x="22" y="124" class="mono line" fill="#a9b1d6" style="animation-delay: 0.28s"><tspan fill="#bb9af7">commits</tspan>  : <tspan fill="#9ece6a" font-weight="700">761 (114 pub + 647 priv)</tspan>  <tspan fill="#565f89">(last 1y)</tspan></text>
+  <text x="22" y="150" class="mono line" fill="#a9b1d6" style="animation-delay: 0.42000000000000004s"><tspan fill="#bb9af7">github</tspan>   : stars <tspan font-weight="700">106</tspan> · prs <tspan font-weight="700">38</tspan> · issues <tspan font-weight="700">45</tspan> · followers <tspan font-weight="700">20</tspan></text>
+  <text x="22" y="176" class="mono line" fill="#a9b1d6" style="animation-delay: 0.56s"><tspan fill="#bb9af7">repos</tspan>    : 16 owned · contributed to 3</text>
+  <text x="22" y="202" class="mono line" fill="#a9b1d6" style="animation-delay: 0.7000000000000001s"><tspan fill="#bb9af7">langs</tspan>    : <tspan fill="#e0af68">Python ████░░░░ 47%   TypeScript ███░░░░░ 39%   C++ █░░░░░░░ 10%</tspan></text>
+  <text x="22" y="228" class="mono line" fill="#a9b1d6" style="animation-delay: 0.8400000000000001s"><tspan fill="#9ece6a">➜</tspan> <tspan fill="#7aa2f7">~</tspan> <tspan fill="#565f89"># updated 2027-01-02</tspan> <tspan class="cursor" fill="#7aa2f7">█</tspan></text>
+</svg>
